@@ -1,0 +1,4 @@
+predictor,period,tests,direction_acc_%,mape_%,trades,win_rate_%,avg_trade_ret_%,total_ret_%
+always-up,all weeks,293,43.34,10.58,293,38.91,-0.79,-231.03
+always-up,first half,104,46.15,9.95,104,44.23,0.17,17.56
+always-up,last half,189,41.8,10.92,189,35.98,-1.32,-248.59

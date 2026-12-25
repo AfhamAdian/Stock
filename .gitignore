@@ -1,0 +1,8 @@
+# Python environment and cache. setup.sh makes .venv again.
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded again by setup.sh (the Kronos-base model is too large for GitHub)
+models/
+external/

@@ -1,0 +1,13 @@
+key,value
+predictor,flat
+horizon,5
+lookback,400
+broker_fee_each_side,0.004
+min_ret,0.00803
+stocks,10
+weeks,52
+first_day,2025-01-09
+last_day,2026-01-15
+skipped,227
+start,2026-11-28T14:48:31
+seconds,2.9

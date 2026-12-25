@@ -1,0 +1,4 @@
+predictor,period,tests,direction_acc_%,mape_%,trades,win_rate_%,avg_trade_ret_%,total_ret_%
+flat,all weeks,293,56.66,3.13,0,,,0.0
+flat,first half,104,53.85,2.97,0,,,0.0
+flat,last half,189,58.2,3.21,0,,,0.0

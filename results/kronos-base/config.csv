@@ -1,0 +1,21 @@
+key,value
+predictor,kronos-base
+horizon,5
+lookback,400
+broker_fee_each_side,0.004
+min_ret,0.00803
+stocks,10
+weeks,52
+first_day,2025-01-09
+last_day,2026-01-15
+skipped,227
+start,2026-11-28T14:48:52
+seconds,30.4
+model,Kronos-base
+tokenizer,Kronos-Tokenizer-base
+samples,5
+T,1.0
+top_p,0.9
+seed,42
+seed_rule,seed + today's date number
+timestamp_rule,BD date + 1 day

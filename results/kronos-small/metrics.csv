@@ -1,0 +1,4 @@
+predictor,period,tests,direction_acc_%,mape_%,trades,win_rate_%,avg_trade_ret_%,total_ret_%
+kronos-small,all weeks,293,52.22,5.25,64,48.44,0.46,29.73
+kronos-small,first half,104,51.92,6.03,22,54.55,1.06,23.42
+kronos-small,last half,189,52.38,4.83,42,45.24,0.15,6.31

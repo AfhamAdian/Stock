@@ -1,0 +1,4 @@
+predictor,period,tests,direction_acc_%,mape_%,trades,win_rate_%,avg_trade_ret_%,total_ret_%
+kronos-base,all weeks,293,50.17,7.87,186,41.94,-0.59,-109.05
+kronos-base,first half,104,46.15,8.51,81,44.44,0.16,13.25
+kronos-base,last half,189,52.38,7.53,105,40.0,-1.16,-122.3
